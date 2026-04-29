@@ -1,0 +1,19 @@
+# Japanese asset folder — must NOT be committed (Falcom copyrighted material)
+イースI&IIクロニクルズ/
+イースI＆IIクロニクルズ/
+Ys Chronicles/
+Ys Chronicles.zip
+YsC/
+
+# Local working artifacts
+work/
+tools/__pycache__/
+*.pyc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
